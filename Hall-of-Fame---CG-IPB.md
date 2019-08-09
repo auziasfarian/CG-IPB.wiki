@@ -1,4 +1,6 @@
 # Karya yang Sudah Dirilis
 
 # Publikasi
-- Asfarian A, Ramadhan W, Putra WA, Raharjanto GM, Frisky R. _Creating a Circular Tower Defense Game: Development and Game Experience Measurement of Orbital Defense X_. Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control. 2019 Jul 30;4(3). [[URL](http://kinetik.umm.ac.id/index.php/kinetik/article/view/779)]
+- Asfarian A, Ramadhan W, Putra WA, Raharjanto GM, Frisky R. 2019. _Creating a Circular Tower Defense Game: Development and Game Experience Measurement of Orbital Defense X_. Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control. 4(3). [[URL](http://kinetik.umm.ac.id/index.php/kinetik/article/view/779)]
+- Asfarian A, Salim H. _Inspeksi Masalah Usabilitas pada Cardboard untuk Permainan Realitas Virtual Menggunakan Teknik Evaluasi Heuristik Lingkungan Virtual_. Jurnal Teknoinfo. 2019 Jan 15;13(1):22-8. [[URL](http://ejurnal.teknokrat.ac.id/index.php/teknoinfo/article/download/196/155)]
+- Pamungkas AT, Dirhami MF, Asfarian A. 2018. _In Situ Observation and Acceptance Measurement of Collaborative Augmented Reality in Education Field of High School Students_. Journal of Advanced Research in Computing and Applications. 2018(1):10-18. [[URL](http://www.akademiabaru.com/doc/ARCAV13_N1_P10_18.pdf)]
