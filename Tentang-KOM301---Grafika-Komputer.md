@@ -1,4 +1,4 @@
-![banner](Interactive-CV-banner.png)
+![](https://github.com/auziasfarian/CG-IPB/blob/master/Interactive-CV-banner.png)
 
 # KOM301 Grafika Komputer
 
