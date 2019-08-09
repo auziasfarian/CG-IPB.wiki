@@ -1,4 +1,8 @@
 # Karya yang Sudah Dirilis
+|![](https://lh3.googleusercontent.com/zkiLqWeZYz-6H0IIWfoUUK7IzlvR6HYPjmaVuTUC-YJgLKbVVRGlYMd8MzCBRWhRX34=w1440-h620-rw ) [Kejar Setoran oleh BitArt Labs](https://play.google.com/store/apps/details?id=com.Bitartlabs.KejarSetoran) | ![](https://lh3.googleusercontent.com/Sb4KRncBmY8PD6BC-2ZZKShikI6S-bCpqpCHq0HJSxjFOOWhIw_lpDTR-TXNdKzIiA=w1440-h620-rw) [Benteng-Bentengan oleh BitArt Labs](https://play.google.com/store/apps/details?id=com.Bitartlabs.BentengBentengan) | ![](https://lh3.googleusercontent.com/Oer1MO28HVqOuppG5SlKi3k9x18Y3gzt7CPDV9Fa4CNazTT_zodZNBh4bgSwZvcqWw=w1440-h620-rw) [Orbital X](https://play.google.com/store/apps/details?id=com.Ramagarya.OrbitX)  |
+|---|---|---|
+
+
 
 # Publikasi
 - Asfarian A, Ramadhan W, Putra WA, Raharjanto GM, Frisky R. 2019. _Creating a Circular Tower Defense Game: Development and Game Experience Measurement of Orbital Defense X_. Kinetik: Game Technology, Information System, Computer Network, Computing, Electronics, and Control. 4(3). [[URL](http://kinetik.umm.ac.id/index.php/kinetik/article/view/779)]
