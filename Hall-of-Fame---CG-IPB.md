@@ -1,5 +1,5 @@
 ## Proyek Akhir Grafika Komputer
-[Playlist](https://www.youtube.com/watch?v=0zH96Lyxhew&list=PLJ71wnPKhTOwzTfYqzrLmqSMTn_D2Iklq)
+- [Project Showcase - 2018](https://www.youtube.com/watch?v=0zH96Lyxhew&list=PLJ71wnPKhTOwzTfYqzrLmqSMTn_D2Iklq)
 
 ## Karya yang Sudah Dirilis
 - [Kejar Setoran](https://play.google.com/store/apps/details?id=com.Bitartlabs.KejarSetoran)
