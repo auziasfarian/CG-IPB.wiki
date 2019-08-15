@@ -4,7 +4,7 @@
 
 ### Window
 Window adalah canvas untuk menempatkan objek.
-Fungsi untuk memunculkan window (Display)
+Fungsi untuk memunculkan window dapat ditulis sebagai berikut :
 ```
 #include <GLFW/glfw3.h>
 #include <stdlib.h>
@@ -18,45 +18,86 @@ Fungsi untuk memunculkan window (Display)
       glfwSetWindowShouldClose(window, GL_TRUE);
     }
 
-    int main(void) {
-    //Fungsi Display
-    GLFWwindow* window;
-    glfwSetErrorCallback(error_callback);
-    if (!glfwInit())
-    exit(EXIT_FAILURE);
-    window = glfwCreateWindow(640, 480, "Simple example", NULL, NULL);
-    if (!window){
-      glfwTerminate();
-      exit(EXIT_FAILURE);
-    }
-    glfwMakeContextCurrent(window);
-    glfwSwapInterval(1);
-    glfwSetKeyCallback(window, key_callback);
-    while (!glfwWindowShouldClose(window)){
-      int width, height;
-      glfwGetFramebufferSize(window, &width, &height);
-      glViewport(0, 0, width, height);
-      //Isi tampilan
-      glfwSwapBuffers(window);
-      glfwPollEvents();
-    }
+ int main(void) {
+        //Window
+        GLFWwindow* window;
+        glfwSetErrorCallback(error_callback);
+
+        if (!glfwInit())exit(EXIT_FAILURE);
+        window = glfwCreateWindow(640, 480, "Simple Example", NULL, NULL);
+
+        if (!window){
+          glfwTerminate();
+          exit(EXIT_FAILURE);
+        }
+
+        glfwMakeContextCurrent(window);
+        glfwSwapInterval(1);
+        glfwSetKeyCallback(window, key_callback);
+
+        while (!glfwWindowShouldClose(window)){
+          int width, height;
+          glfwGetFramebufferSize(window, &width, &height);
+          glViewport(0, 0, width, height);
+          //fungsi untuk menampilkan objek
+          glfwSwapBuffers(window);
+          glfwPollEvents();
+        }
+
     //Fungsi Exit
     glfwDestroyWindow(window);
     glfwTerminate();
     exit(EXIT_SUCCESS);
-    }
+ }
 ```
-Untuk mengatur ukuran window yang ingin ditampilkan maka window didefinisikan dalam fungsi berikut:
+Untuk mengatur ukuran window yang ingin ditampilkan maka window dapat didefinisikan dengan glfwCreateWindow. Parameter pertama dan kedua adalah panjang dan lebar window sementara parameter ketiga adalah judul dari window yang ditampilkan.
+
 ```
 window = glfwCreateWindow(800, 800, "Judul Window", NULL, NULL);
 ```
-Sedangkan untuk mengatur titik awal penghitungan koordinat objek dimulai dapat dilakukan dengan glViewport
+Sedangkan untuk mengatur titik awal penghitungan koordinat objek dimulai dapat dilakukan dengan glViewport. Dua parameter pertama glViewport mengatur lokasi sudut kiri bawah window. Parameter ketiga dan keempat mengatur lebar dan tinggi window dan umumnya sama dengan ukuran window GLFW.
+
 ```
 glViewport(0, 0, width, height);
 ```
-Dua parameter pertama glViewport mengatur lokasi sudut kiri bawah window. Parameter ketiga dan keempat mengatur lebar dan tinggi window dan umumnya sama dengan ukuran window GLFW.
+Fungsi untuk setup viewport dapat ditulis sebagai berikut :
+```
+void setup_viewport(GLFWwindow* window)
+{
+    // setting viewports size, projection etc
+    float ratio;
+    int width, height;
+    glfwGetFramebufferSize(window, &width, &height);
+    ratio = width / (float) height;
+    glViewport(0, 0, width, height);
 
-Contoh : Membuat segitiga hijau
+    glClear(GL_COLOR_BUFFER_BIT);
+    glMatrixMode(GL_PROJECTION);
+    glLoadIdentity();
+    glOrtho(0, 800, 800, 0, 1.f, -1.f);
+    glMatrixMode(GL_MODELVIEW);
+    glLoadIdentity();
+}
+```
+Fungsi display berfungsi untuk mengatur warna backgrpund dari window yang ditampilkan. Fungsi display dapat ditulis sebagai berikut:
+```
+    void display()
+    {
+    glClearColor(0.2f, 0.3f, 0.3f, 1.0f); //warna background
+    glClear(GL_COLOR_BUFFER_BIT);
+    glFlush();
+    }
+```
+Fungsi setup_viewport dan display dapat dipanggil dalam fungsi main
+```
+      while (!glfwWindowShouldClose(window)){
+           setup_viewport(window);
+           display();
+          glfwSwapBuffers(window);
+       }
+```
+
+Contoh : Membuat segitiga berwarna hijau
 >       glBegin(GL_TRIANGLES);
 >       glColor3d(0, 255, 0);
 >       glVertex3f(-0.6f, -0.4f, 0.f);
