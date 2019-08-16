@@ -96,14 +96,32 @@ Fungsi setup_viewport dan display dapat dipanggil dalam fungsi main
           glfwSwapBuffers(window);
        }
 ```
+### Sistem Koordinat
+Default yang ditetapkan pada glfw untuk titik koordinat (0,0) berada di tengah. Untuk mengubahnya kita bisa mengatur dengan glViewport.
+
+-Untuk membuat suatu objek diawali dengan glBegin() dan diakhiri dengan glEnd().
+-Untuk memberi warna pada objek bisa dilakukan dengan glColor3d() atau glColor3ub() dan berisi value RGB dari warna yang diinginkan.
+
+### Objek 2 Dimensi
+-Untuk membuat objek 2 dimensi dapat dilakukan dengan glVertex2f() atau glVertex2d()
+-Parameter pertama adalah titik koordinat x dan parameter kedua adalah titik koordinat y.
 
 Contoh : Membuat segitiga berwarna hijau
 >       glBegin(GL_TRIANGLES);
 >       glColor3d(0, 255, 0);
->       glVertex2f(-0.6f, -0.4f, 0.f);
->       glVertex2f(0.6f, -0.4f, 0.f);
->       glVertex2f(0.f, 0.6f, 0.f);
+>       glVertex2f(-0.6f, -0.4f);
+>       glVertex2f(0.6f, -0.4f);
+>       glVertex2f(0.f, 0.6f);
 >       glEnd();
+
+atau
+
+>   glBegin(GL_TRIANGLES);
+>   glColor3d(0, 255, 0);
+>   glVertex2d(0, 0);
+>   glVertex2d(0, 10);
+>   glVertex2d(5, 10);
+>   glEnd();
 
 Contoh GL_LINE_LOOP
 ```
@@ -120,10 +138,6 @@ void display()  {
   glFlush();
 }
 ```
-### Sistem Koordinat
-Default yang ditetapkan pada glfw untuk titik koordinat (0,0) berada di tengah. Untuk mengubahnya kita bisa mengatur dengan glViewport.
 
+Coba buat 8 titik dengan menggunakan fungsi yang berbeda-beda yaitu GL_POINTS, GL_LINES, GL_LINE_STRIP, GL_LINE_LOOP, GL_TRIANGLES, GL_TRIANGLE_STRIP, GL_TRIANGLE_FAN, GL_QUADS, GL_QUAD STRIP, dan GL_POLYGON
 
-
-
-### Objek 2 Dimensi
