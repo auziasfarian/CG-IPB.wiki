@@ -101,6 +101,7 @@ Default yang ditetapkan pada glfw untuk titik koordinat (0,0) berada di tengah. 
 
 - Untuk membuat suatu objek diawali dengan glBegin() dan diakhiri dengan glEnd().
 - Untuk memberi warna pada objek bisa dilakukan dengan glColor3d() atau glColor3ub() dan berisi value RGB dari warna yang diinginkan.
+- Membuat fungsi grid
 
 ### Objek 2 Dimensi
 - Untuk membuat objek 2 dimensi dapat dilakukan dengan glVertex2f() atau glVertex2d()
@@ -115,14 +116,14 @@ Contoh : Membuat segitiga berwarna hijau
 >       glEnd();
 
 atau
-
->   glBegin(GL_TRIANGLES);
->   glColor3d(0, 255, 0);
->   glVertex2d(0, 0);
->   glVertex2d(0, 10);
->   glVertex2d(5, 10);
->   glEnd();
-
+```
+glBegin(GL_TRIANGLES);
+glColor3d(0, 255, 0);
+glVertex2d(0, 0);
+glVertex2d(0, 10);
+glVertex2d(5, 10);
+glEnd();
+```
 Contoh GL_LINE_LOOP
 ```
 void display()  {
