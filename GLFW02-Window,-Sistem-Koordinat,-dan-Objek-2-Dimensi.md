@@ -139,7 +139,8 @@ void display()  {
   glFlush();
 }
 ```
-####LATIHAN
+###LATIHAN
+
 Coba buat 8 titik dengan menggunakan fungsi yang berbeda-beda yaitu 
 - GL_POINTS
 - GL_LINES
