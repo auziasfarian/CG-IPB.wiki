@@ -100,10 +100,30 @@ Fungsi setup_viewport dan display dapat dipanggil dalam fungsi main
 Contoh : Membuat segitiga berwarna hijau
 >       glBegin(GL_TRIANGLES);
 >       glColor3d(0, 255, 0);
->       glVertex3f(-0.6f, -0.4f, 0.f);
->       glVertex3f(0.6f, -0.4f, 0.f);
->       glVertex3f(0.f, 0.6f, 0.f);
+>       glVertex2f(-0.6f, -0.4f, 0.f);
+>       glVertex2f(0.6f, -0.4f, 0.f);
+>       glVertex2f(0.f, 0.6f, 0.f);
 >       glEnd();
 
+Contoh GL_LINE_LOOP
+```
+void display()  {
+  glClear(GL_COLOR_BUFFER_BIT);
+  glColor3f(0.0, 1.0, 0.0);
+  
+  glBegin(GL_LINE_LOOP);
+  glVertex2f(-0.7, -0.7);
+  glVertex2f(0.7, -0.7);
+  glVertex2f(0, 0.7);
+  glEnd();
+  
+  glFlush();
+}
+```
 ### Sistem Koordinat
+Default yang ditetapkan pada glfw untuk titik koordinat (0,0) berada di tengah. Untuk mengubahnya kita bisa mengatur dengan glViewport.
+
+
+
+
 ### Objek 2 Dimensi
