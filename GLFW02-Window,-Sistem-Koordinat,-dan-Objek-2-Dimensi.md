@@ -139,7 +139,17 @@ void display()  {
   glFlush();
 }
 ```
-LATIHAN
-Coba buat 8 titik dengan menggunakan fungsi yang berbeda-beda yaitu GL_POINTS, GL_LINES, GL_LINE_STRIP, GL_LINE_LOOP, GL_TRIANGLES, GL_TRIANGLE_STRIP, GL_TRIANGLE_FAN, GL_QUADS, GL_QUAD STRIP, dan GL_POLYGON
-Temukan perbedaan dari fungsi-fungsi tersebut
+####LATIHAN
+Coba buat 8 titik dengan menggunakan fungsi yang berbeda-beda yaitu 
+- GL_POINTS
+- GL_LINES
+- GL_LINE_STRIP
+- GL_LINE_LOOP
+- GL_TRIANGLES
+- GL_TRIANGLE_STRIP
+- GL_TRIANGLE_FAN
+- GL_QUADS
+- GL_QUAD STRIP
+- GL_POLYGON
+Temukan perbedaan dari fungsi-fungsi tersebut!
 
