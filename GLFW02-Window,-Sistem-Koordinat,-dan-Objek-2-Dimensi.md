@@ -5,7 +5,7 @@
 ### Window
 Window adalah canvas untuk menempatkan objek.
 Fungsi untuk memunculkan window dapat ditulis sebagai berikut :
-```
+```cpp
 #include <GLFW/glfw3.h>
 #include <stdlib.h>
 #include <stdio.h>
@@ -52,16 +52,16 @@ Fungsi untuk memunculkan window dapat ditulis sebagai berikut :
 ```
 Untuk mengatur ukuran window yang ingin ditampilkan maka window dapat didefinisikan dengan glfwCreateWindow. Parameter pertama dan kedua adalah panjang dan lebar window sementara parameter ketiga adalah judul dari window yang ditampilkan.
 
-```
+```cpp
 window = glfwCreateWindow(800, 800, "Judul Window", NULL, NULL);
 ```
 Sedangkan untuk mengatur titik awal penghitungan koordinat objek dimulai dapat dilakukan dengan glViewport. Dua parameter pertama glViewport mengatur lokasi sudut kiri bawah window. Parameter ketiga dan keempat mengatur lebar dan tinggi window dan umumnya sama dengan ukuran window GLFW.
 
-```
+```cpp
 glViewport(0, 0, width, height);
 ```
 Fungsi untuk setup viewport dapat ditulis sebagai berikut :
-```
+```cpp
 void setup_viewport(GLFWwindow* window)
 {
     // setting viewports size, projection etc
@@ -80,7 +80,7 @@ void setup_viewport(GLFWwindow* window)
 }
 ```
 Fungsi display berfungsi untuk mengatur warna backgrpund dari window yang ditampilkan. Fungsi display dapat ditulis sebagai berikut:
-```
+```cpp
     void display()
     {
     glClearColor(0.2f, 0.3f, 0.3f, 1.0f); //warna background
@@ -89,7 +89,7 @@ Fungsi display berfungsi untuk mengatur warna backgrpund dari window yang ditamp
     }
 ```
 Fungsi setup_viewport dan display dapat dipanggil dalam fungsi main
-```
+```cpp
       while (!glfwWindowShouldClose(window)){
            setup_viewport(window);
            display();
@@ -116,7 +116,7 @@ Contoh : Membuat segitiga berwarna hijau
 >       glEnd();
 
 atau
-```
+```cpp
 glBegin(GL_TRIANGLES);
 glColor3d(0, 255, 0);
 glVertex2d(0, 0);
@@ -125,7 +125,7 @@ glVertex2d(5, 10);
 glEnd();
 ```
 Contoh GL_LINE_LOOP
-```
+```cpp
 void display()  {
   glClear(GL_COLOR_BUFFER_BIT);
   glColor3f(0.0, 1.0, 0.0);
