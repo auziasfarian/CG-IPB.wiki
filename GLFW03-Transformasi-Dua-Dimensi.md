@@ -90,3 +90,6 @@ int main(void) {
     exit(EXIT_SUCCESS);
  }
 ```
+### Rotasi
+
+Rotasi adalah operasi yang menyebabkan objek bergerak berputar pada titik pusat atau pada sumbu putar yang dipilih berdasarkan sudut putaran tertentu. 
