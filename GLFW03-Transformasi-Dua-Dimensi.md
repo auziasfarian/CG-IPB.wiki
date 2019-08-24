@@ -141,5 +141,5 @@ glEnd();
 
 ### Latihan
 
-Coba kombinasikan ketiga transformasi di atas. **Clue** :bisa pakai fungsi **glPushMatrix()** dan **glPopMatrix()**. 
+Coba kombinasikan ketiga transformasi di atas. **Clue** : bisa pakai fungsi **glPushMatrix()** dan **glPopMatrix()**. 
 
