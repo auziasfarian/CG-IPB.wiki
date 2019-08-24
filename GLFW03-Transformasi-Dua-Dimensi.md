@@ -102,7 +102,7 @@ Di GLFW terdapat fungsi untuk melakukan rotasi yaitu :
 ```cpp
 glRotatef(angleRotatation, xValue, yValue, zValue);
 ```
-
+Angle (+) berarti berlawanan arah dengan jarum jam dan (-) searah dengan jarum jam. 
 Contoh penggunaan rotasi di GLFW :
 
 ```cpp
