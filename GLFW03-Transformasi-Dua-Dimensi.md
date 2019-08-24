@@ -106,13 +106,15 @@ Angle (+) berarti berlawanan arah dengan jarum jam dan (-) searah dengan jarum j
 Contoh penggunaan rotasi di GLFW :
 
 ```cpp
-glRotatef(30, 0, 0, 0); // Berputar 30 derajat anticlockwise pada titik pusat (0,0)
-glBegin(GL_TRIANGLES);
-  glColor3d(0, 255, 0);
-  glVertex2d(0, 0);
-  glVertex2d(0, 800);
-  glVertex2d(800, 800);
+glRotatef(-30, 0, 0, 1); // Berputar 30 derajat anticlockwise pada titik pusat (0,0)
+    glBegin(GL_TRIANGLES);
+    glColor3d(0, 255, 0);
+    glVertex2d(0, 0);
+    glVertex2d(0, 800);
+    glVertex2d(800, 800);
 glEnd();
 ```
+
+
 
 
