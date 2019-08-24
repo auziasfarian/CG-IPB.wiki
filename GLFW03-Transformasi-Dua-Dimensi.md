@@ -102,7 +102,7 @@ Di GLFW terdapat fungsi untuk melakukan rotasi yaitu :
 ```cpp
 glRotatef(angleRotatation, xValue, yValue, zValue);
 ```
-Angle (+) berarti berlawanan arah dengan jarum jam dan (-) searah dengan jarum jam. 
+Angle (+) berarti searah dengan jarum jam dan (-) berlawanan arah dengan jarum jam. 
 Contoh penggunaan rotasi di GLFW :
 
 ```cpp
@@ -113,6 +113,18 @@ glRotatef(-30, 0, 0, 1); // Berputar 30 derajat anticlockwise pada titik pusat (
     glVertex2d(0, 800);
     glVertex2d(800, 800);
 glEnd();
+```
+
+### Skala
+
+Skala diunakan untuk mengubah ukuran suatu objek. Operasi yang digunakan adalah perkalian. Bentuk persamaannya dapat ditulis sebagai berikut.
+
+![](https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/03%20-%20Transformasi%20Dua%20Dimensi/Scaling.png)
+
+Di GLFW terdapat fungsi untuk melakukan skala yaitu :
+
+```cpp
+glScalef(xValue, yValue, zValue);
 ```
 
 
