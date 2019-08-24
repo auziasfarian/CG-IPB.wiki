@@ -92,4 +92,13 @@ int main(void) {
 ```
 ### Rotasi
 
-Rotasi adalah operasi yang menyebabkan objek bergerak berputar pada titik pusat atau pada sumbu putar yang dipilih berdasarkan sudut putaran tertentu. 
+Rotasi adalah operasi yang menyebabkan objek bergerak berputar pada titik pusat atau pada sumbu putar yang dipilih berdasarkan sudut putaran tertentu. Bentuk persamaannya dapat ditulis sebagai berikut.
+
+![](https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/03%20-%20Transformasi%20Dua%20Dimensi/Rotation.png)
+
+Di GLFW terdapat fungsi untuk melakukan rotasi yaitu :
+
+```cpp
+glRotatef(angleRotatation, xValue, yValue, zValue);
+```
+
