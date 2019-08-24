@@ -106,8 +106,8 @@ Angle (+) berarti searah dengan jarum jam dan (-) berlawanan arah dengan jarum j
 Contoh penggunaan rotasi di GLFW :
 
 ```cpp
-glRotatef(-30, 0, 0, 1); // Berputar 30 derajat anticlockwise pada titik pusat (0,0)
-    glBegin(GL_TRIANGLES);
+    glRotatef(-30, 0, 0, 1); // Berputar 30 derajat anticlockwise pada titik pusat (0,0)
+glBegin(GL_TRIANGLES);
     glColor3d(0, 255, 0);
     glVertex2d(0, 0);
     glVertex2d(0, 800);
@@ -127,6 +127,16 @@ Di GLFW terdapat fungsi untuk melakukan skala yaitu :
 glScalef(xValue, yValue, zValue);
 ```
 
+Contoh penggunaan skala di GLFW :
 
+```cpp
+   glScalef(0.75,0.25,1); // Sumbu X diperkecil menjadi 0.75 dan sumbu Y diperkecil menjadi 0.25
+glBegin(GL_TRIANGLES);
+   glColor3d(0, 255, 0);
+   glVertex2d(400, 0);
+   glVertex2d(0, 800);
+   glVertex2d(800, 800);
+glEnd();
+```
 
 
