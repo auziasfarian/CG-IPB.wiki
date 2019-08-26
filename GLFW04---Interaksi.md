@@ -1,1 +1,1 @@
-asfasfasf
+Pada modul kali ini, kita akan melihat beberapa sarana interaksi yang mungkin dibuat dengan memanfaatkan GLFW.
