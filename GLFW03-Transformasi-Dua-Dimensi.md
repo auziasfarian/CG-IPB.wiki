@@ -58,7 +58,7 @@ int main(void) {
     glfwSetErrorCallback(error_callback);
 
     if (!glfwInit())exit(EXIT_FAILURE);
-    window = glfwCreateWindow(640, 480, "Simple Example", NULL, NULL);
+    window = glfwCreateWindow(800, 800, "Simple Example", NULL, NULL);
 
     if (!window){
         glfwTerminate();
