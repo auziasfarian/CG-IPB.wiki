@@ -219,3 +219,32 @@ void mouse_button_callback(GLFWwindow* window, int button, int action, int mods)
     rect.doIfClicked(button, action, xpos, ypos);
 }
 ```
+
+### Merespons Tombol pada _Keyboard_
+Terakhir adalah merespons penekanan tombol pada _keyboard_. Kita akan menggerakkan kotak yang kita punya dengan menekan tombol panah pada _keyboard_. Untuk dapat melakukan hal tersebut, kita modifikasi fungsi `doIfKeyPressed` menjadi seperti berikut:
+
+```cpp
+void doIfKeyPressed(int key, int action){
+        if (key == GLFW_KEY_UP && action == GLFW_PRESS)
+            y-=10;
+        if (key == GLFW_KEY_DOWN && action == GLFW_PRESS)
+            y+=10;
+        if (key == GLFW_KEY_LEFT && action == GLFW_PRESS)
+            x-=10;
+        if (key == GLFW_KEY_RIGHT && action == GLFW_PRESS)
+            x+=10;
+    }
+```
+
+Selanjutnya, mirip dengan sebelumnya, kita panggil fungsi `doIfKeyPressed` di dalam fungsi `key_callback`. Setelah itu, Anda dapat menjalankan program dan menggerakkan kotak Anda ke atas, bawah, kiri, dan kanan dengan menggunakan tombol panah pada _keyboard_. Untuk tombol lainnya, Anda dapat cek aliasnya pada halaman [glfw.org/docs/latest/group__keys.html](glfw.org/docs/latest/group__keys.html).
+
+```cpp
+static void key_callback(GLFWwindow* window, int key, int scancode, int action, int mods){
+    rect.doIfKeyPressed(key, action);
+}
+```
+
+## Latihan
+Modifikasi program tersebut untuk menerapkan interaksi berikut:
+* Posisi _rectangle_ selalu sama dengan posisi kursor.
+* Mensimulasikan gerakan _drag and drop_ pada _rectangle_.
