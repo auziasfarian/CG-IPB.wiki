@@ -149,3 +149,9 @@ Secara umum, struktur fungsi `main` tersebut masih sama dengan program kita pada
 Sekarang, jalankan program tersebut, dan apabila berhasil, sebuah kotak putih akan muncul pada bagian tengah layar. 
 
 ![](https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/04%20-%20Interaksi%20(mouse%20dan%20keyboard)/interaksi01.jpg?raw=true)
+
+### Merespons Perubahan Posisi Kursor
+Sekarang, kita akan mencoba membuat fungsi _callbacks_ untuk merespons perubahan posisi kursor pada layar. Hal yang ingin kita lakukan adalah:
+* Ketika kursor berada di dalam kotak, warna kotak akan berubah menjadi hijau. 
+* Ketika kursor berada di luar kotak, warna kotak akan berubah menjadi putih.
+Agar hal ini dapat dilakukan, kita akan membuat implementasi dari dua fungsi, yaitu `checkIfSelected` untuk mendeteksi apakah kursor berada di dalam kotak serta `cursor_position_callback'. 
