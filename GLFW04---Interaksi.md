@@ -154,6 +154,18 @@ Sekarang, jalankan program tersebut, dan apabila berhasil, sebuah kotak putih ak
 Sekarang, kita akan mencoba membuat fungsi _callbacks_ untuk merespons perubahan posisi kursor pada layar. Hal yang ingin kita lakukan adalah:
 * Ketika kursor berada di dalam kotak, warna kotak akan berubah menjadi hijau. 
 * Ketika kursor berada di luar kotak, warna kotak akan berubah menjadi putih.
-Agar hal ini dapat dilakukan, kita akan membuat implementasi dari dua fungsi, yaitu `checkIfSelected` untuk mendeteksi apakah kursor berada di dalam kotak serta `cursor_position_callback`.
+Agar hal ini dapat dilakukan, kita akan membuat implementasi dari dua fungsi, yaitu `doIfSelected` untuk mendeteksi apakah kursor berada di dalam kotak serta `cursor_position_callback`.
 
- 
+```cpp
+    void doIfSelected(double xpos, double ypos){
+        double left = x - size;
+        double right = x + size;
+        double top = y + size;
+        double bottom = y - size;
+        
+        if((xpos > left) && (xpos < right) && (ypos < top) && (ypos > bottom))
+            red = blue = 0;
+        else
+            red = blue = 255;
+    }
+```
