@@ -180,6 +180,8 @@ static void cursor_position_callback(GLFWwindow* window, double xpos, double ypo
 }
 ```
 
-Setiap kali _event_ perubahan posisi kursor terjadi, fungsi tersebut akan mendapatkan tiga informasi, yaitu _pointer_ ke _window_ tempat kursor berada serta kordinat _x_ dan _y_ kursor pada koordinat _window_. Ingat bahwa titik asal (0,0) pada koordinat (window) berada pada sisi kiri atas _window_. Informasi koordinat tersebut kemudian kita teruskan ke kotak yang kita gambar untuk selanjutkan dicek posisi terhadap tepian kotak. 
+Setiap kali _event_ perubahan posisi kursor terjadi, fungsi tersebut akan mendapatkan tiga informasi, yaitu _pointer_ ke _window_ tempat kursor berada serta kordinat _x_ dan _y_ kursor pada koordinat _window_. Ingat bahwa titik asal (0,0) pada koordinat _window_ berada pada sisi kiri atas. Informasi koordinat tersebut kemudian kita teruskan ke kotak yang kita gambar untuk selanjutkan dicek posisi terhadap tepian kotak. 
 
 Setelah selesai, Anda dapat menjalankan program tersebut dan melihat hasilnya. 
+
+### Merespons Perubahan Posisi Kursor
