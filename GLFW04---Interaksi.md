@@ -61,10 +61,10 @@ public:
             glVertex2f(-size + x, -size + y);
         glEnd();
     }
-
+    GLboolean isRectangleSelected(double xpos, double ypos){return GL_TRUE;}
     void doIfSelected(double xpos, double ypos){}
     void doIfKeyPressed(int key, int action){}
-    void doIfClicked(int button, int action, double posx, double posy){}
+    void doIfClicked(int button, int action, double xpos, double ypos){}
 };
 Rectangle rect;
 ``` 
@@ -154,18 +154,28 @@ Sekarang, jalankan program tersebut, dan apabila berhasil, sebuah kotak putih ak
 Sekarang, kita akan mencoba membuat fungsi _callbacks_ untuk merespons perubahan posisi kursor pada layar. Hal yang ingin kita lakukan adalah:
 * Ketika kursor berada di dalam kotak, warna kotak akan berubah menjadi hijau. 
 * Ketika kursor berada di luar kotak, warna kotak akan berubah menjadi putih.
-Agar hal ini dapat dilakukan, kita akan membuat implementasi dari dua fungsi, yaitu `doIfSelected` untuk mendeteksi apakah kursor berada di dalam kotak serta `cursor_position_callback`.
+Agar hal ini dapat dilakukan, kita akan membuat implementasi dari tiga fungsi, yaitu `isRectangleSelected` untuk mendeteksi apakah kursor berada di dalam kotak, `doIfSelected` untuk mengubah warna kotak ketika kotak tersebut dipilih, serta `cursor_position_callback`.
 
 Pada fungsi `doIfSelected`, kita harus melakukan mengecek posisi kursor terhadap tepi luar kotak yang digambar. Hal ini dapat dilakukan dengan mudah dengan melakukan pengecekan sederhana terhadap sisi kiri, kanan, atas, dan bawah dari kotak. Implementasi kode dari hal tersebut adalah sebagai berikut:
 
 ```cpp
-    void doIfSelected(double xpos, double ypos){
+    GLboolean isRectangleSelected(double xpos, double ypos){
         double left = x - size;
         double right = x + size;
         double top = y + size;
         double bottom = y - size;
-        
+
         if((xpos > left) && (xpos < right) && (ypos < top) && (ypos > bottom))
+            return GL_TRUE;
+        else
+            return GL_FALSE;
+    }
+```
+
+Fungsi ini kemudian kita gunakan pada fungsi `doIfSelected`.
+```cpp
+    void doIfSelected(double xpos, double ypos){
+        if(isRectangleSelected(xpos, ypos) == GL_TRUE)
             red = blue = 0;
         else
             red = blue = 255;
@@ -184,4 +194,25 @@ Setiap kali _event_ perubahan posisi kursor terjadi, fungsi tersebut akan mendap
 
 Setelah selesai, Anda dapat menjalankan program tersebut dan melihat hasilnya. 
 
-### Merespons Perubahan Posisi Kursor
+### Merespons Penekanan Tombol pada _Mouse_
+Berikutnya, kita akan mencoba merespons penekanan tombol kiri dan kanan pada _mouse_. Aksi yang dilakukan sederhana, yaitu posisi kotak akan berpindah ke koordinat tempat kursor diklik.
+
+Pertama, kita buat implementasi dari fungsi `doIfClicked`. Di sini kita akan melakukan pengecekan terhadap tombol (`button`) dan aksi (`action`) yang dilakukan oleh pengguna. Pada kali ini, kita akan mengecek apakah pengguna menekan (`GLFW_PRESS`) tombol kiri _mouse_ (`GLFW_MOUSE_BUTTON_LEFT`). Apabila kedua kondisi tersebut terpenuhi, posisi kordinat dari kotak akan berpindah ke posisi tempat kursor berada saat _event_ terjadi (`xpos` dan `ypos`).
+
+```cpp
+    void doIfClicked(int button, int action, double xpos, double ypos){
+        if (button == GLFW_MOUSE_BUTTON_LEFT && action == GLFW_PRESS){
+            x = xpos;
+            y = ypos;
+        }
+    }
+```
+
+Kemudian, kita panggil fungsi tersebut pada `mouse_button_callback`. Jalankan program, dan coba untuk mengklik tombol kanan _mouse_ di berbagai tempat untuk memindahkan koordinat kotak tersebut.  
+```cpp
+void mouse_button_callback(GLFWwindow* window, int button, int action, int mods){
+    double xpos, ypos;
+    glfwGetCursorPos(window, &xpos, &ypos);
+    rect.doIfClicked(button, action, xpos, ypos);
+}
+```
