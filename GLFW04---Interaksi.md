@@ -69,6 +69,7 @@ Rectangle rect;
 ``` 
 
 Pada bagian selanjutnya, kita akan mendefinisikan prototipe dari fungsi _callbacks_ yang akan kita buat. Pada saat ini, selain `error callback` ketiga fungsi lainnya masih kita kosongkan. 
+
 ```cpp
 /*
  * CALLBACKS FUNCTIONS
@@ -86,3 +87,60 @@ static void cursor_position_callback(GLFWwindow* window, double xpos, double ypo
 // Callback untuk merespons penekanan tombol pada mouse
 void mouse_button_callback(GLFWwindow* window, int button, int action, int mods){}
 ```
+
+Pada bagian terakhir, kita menambahkan fungsi `main` untuk menjalankan program. 
+```cpp
+/*
+ * MAIN FUNCTION
+ */
+int main(void) {
+    /* Creating Windows */
+    GLFWwindow* window;
+    glfwSetErrorCallback(error_callback);
+    if (!glfwInit()) exit(EXIT_FAILURE);
+    glfwWindowHint(GLFW_RESIZABLE, GLFW_FALSE);
+    window = glfwCreateWindow(400, 400, "Interaction", NULL, NULL);
+    if (!window){
+        glfwTerminate();
+        exit(EXIT_FAILURE);
+    }
+    glfwMakeContextCurrent(window);
+    glfwSwapInterval(1);
+
+    /* Registering Callbacks */
+    glfwSetKeyCallback(window, key_callback);
+    glfwSetCursorPosCallback(window, cursor_position_callback);
+    glfwSetMouseButtonCallback(window, mouse_button_callback);
+
+
+    /* MAIN LOOP */
+    while (!glfwWindowShouldClose(window)){
+        /* Preparing Frame Creation */
+        float ratio;
+        int width, height;
+        glfwGetFramebufferSize(window, &width, &height);
+        ratio = width / (float) height;
+        glViewport(0, 0, width, height);
+        glClear(GL_COLOR_BUFFER_BIT);
+        glMatrixMode(GL_PROJECTION);
+        glLoadIdentity();
+        glOrtho(0, 400, 400 , 0 , 1.f, -1.f);
+        glMatrixMode(GL_MODELVIEW);
+        glLoadIdentity();
+        
+        /* Object Drawing*/
+        rect.display();
+        
+        /* Handling Frame Changes */
+        glfwSwapBuffers(window);
+        glfwPollEvents();
+    }
+    
+    /* Destroying Windows */
+    glfwDestroyWindow(window);
+    glfwTerminate();
+    exit(EXIT_SUCCESS);
+}
+```
+
+Secara umum, struktur fungsi `main` tersebut masih sama dengan program kita pada pekan sebelumnya. Hanya saja, sekarang kita memiliki tambahan tiga buah fungsi, yaitu `glfwSetKeyCallback()`, `glfwSetCursorPosCallback()`, dan `glfwSetMouseButtonCallback(window, mouse_button_callback)`, sebelum _loop_ utama program dijalankan. Ketiga fungsi ini digunakan untuk mendaftarkan fungsi _callback_ yang telah kita siapkan sebelumnya. 
