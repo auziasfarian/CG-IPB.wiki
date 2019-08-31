@@ -67,3 +67,22 @@ public:
 };
 Rectangle rect;
 ``` 
+
+Pada bagian selanjutnya, kita akan mendefinisikan prototipe dari fungsi _callbacks_ yang akan kita buat. Pada saat ini, selain `error callback` ketiga fungsi lainnya masih kita kosongkan. 
+```cpp
+/*
+ * CALLBACKS FUNCTIONS
+ */
+static void error_callback(int error, const char* description) {
+    fputs(description, stderr);
+}
+
+// Callback untuk merespons penekanan kunci pada keyboard
+static void key_callback(GLFWwindow* window, int key, int scancode, int action, int mods){}
+
+// Callback untuk merespons perubahan posisi kursor
+static void cursor_position_callback(GLFWwindow* window, double xpos, double ypos){}
+
+// Callback untuk merespons penekanan tombol pada mouse
+void mouse_button_callback(GLFWwindow* window, int button, int action, int mods){}
+```
