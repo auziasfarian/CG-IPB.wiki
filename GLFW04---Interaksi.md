@@ -30,6 +30,7 @@ Jenis kedua terbagi menjadi:
 ## Bedah Kode
 Sekarang, kita akan melihat bagaimana cara merespons _event_ dengan menggunakan _callback_. Sebagai demo, kita akan menggunakan sebuah _class_ bernama Rectangle yang dapat digunakan untuk menggambar sebuah kotak di layar. 
 
+### Struktur Program
 ```cpp
 #include <GLFW/glfw3.h>
 #include <iostream>
@@ -143,4 +144,6 @@ int main(void) {
 }
 ```
 
-Secara umum, struktur fungsi `main` tersebut masih sama dengan program kita pada pekan sebelumnya. Hanya saja, sekarang kita memiliki tambahan tiga buah fungsi, yaitu `glfwSetKeyCallback()`, `glfwSetCursorPosCallback()`, dan `glfwSetMouseButtonCallback(window, mouse_button_callback)`, sebelum _loop_ utama program dijalankan. Ketiga fungsi ini digunakan untuk mendaftarkan fungsi _callback_ yang telah kita siapkan sebelumnya. 
+Secara umum, struktur fungsi `main` tersebut masih sama dengan program kita pada pekan sebelumnya. Hanya saja, sekarang kita memiliki tambahan tiga buah fungsi, yaitu `glfwSetKeyCallback()`, `glfwSetCursorPosCallback()`, dan `glfwSetMouseButtonCallback()`, sebelum _loop_ utama program dijalankan. Ketiga fungsi ini digunakan untuk mendaftarkan fungsi _callback_ yang telah kita siapkan sebelumnya. 
+
+Sekarang, jalankan program tersebut, dan apabila berhasil, sebuah kotak putih akan muncul pada bagian tengah layar. 
