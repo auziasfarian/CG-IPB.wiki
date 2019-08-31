@@ -28,7 +28,7 @@ Jenis kedua terbagi menjadi:
 * `glfwSetWindowFocusCallback`: jendela aktif atau tidak aktif.
 
 ## Bedah Kode
-Sekarang, kita akan melihat bagaimana cara merespons _event_ dengan menggunakan _callback_. Sebagai demo, kita akan menggunakan sebuah _class_ bernama Rectangle yang dapat digunakan untuk menggambar sebuah kotak di layar. 
+Sekarang, kita akan melihat bagaimana cara merespons _event_ dengan menggunakan _callback_. Sebagai demo, kita akan menggunakan sebuah _class_ bernama `Rectangle` yang dapat digunakan untuk menggambar sebuah kotak di layar. 
 
 ### Struktur Program
 ```cpp
@@ -156,6 +156,8 @@ Sekarang, kita akan mencoba membuat fungsi _callbacks_ untuk merespons perubahan
 * Ketika kursor berada di luar kotak, warna kotak akan berubah menjadi putih.
 Agar hal ini dapat dilakukan, kita akan membuat implementasi dari dua fungsi, yaitu `doIfSelected` untuk mendeteksi apakah kursor berada di dalam kotak serta `cursor_position_callback`.
 
+Pada fungsi `doIfSelected`, kita harus melakukan mengecek posisi kursor terhadap tepi luar kotak yang digambar. Hal ini dapat dilakukan dengan mudah dengan melakukan pengecekan sederhana terhadap sisi kiri, kanan, atas, dan bawah dari kotak. Implementasi kode dari hal tersebut adalah sebagai berikut:
+
 ```cpp
     void doIfSelected(double xpos, double ypos){
         double left = x - size;
@@ -169,3 +171,15 @@ Agar hal ini dapat dilakukan, kita akan membuat implementasi dari dua fungsi, ya
             red = blue = 255;
     }
 ```
+
+Setelah kita memodifikasi fungsi pada _class_ `Rectangle` tersebut, tugas berikutnya adalah memastikan fungsi tersebut dipanggil ketika posisi _mouse_ berubah. Caranya adalah dengan menambahkan baris berikut pada implementasi fungsi `cursor_position_callback`:
+
+```cpp
+static void cursor_position_callback(GLFWwindow* window, double xpos, double ypos){
+    rect.doIfSelected(xpos, ypos);
+}
+```
+
+Setiap kali _event_ perubahan posisi kursor terjadi, fungsi tersebut akan mendapatkan tiga informasi, yaitu _pointer_ ke _window_ tempat kursor berada serta kordinat _x_ dan _y_ kursor pada koordinat _window_. Ingat bahwa titik asal (0,0) pada koordinat (window) berada pada sisi kiri atas _window_. Informasi koordinat tersebut kemudian kita teruskan ke kotak yang kita gambar untuk selanjutkan dicek posisi terhadap tepian kotak. 
+
+Setelah selesai, Anda dapat menjalankan program tersebut dan melihat hasilnya. 
