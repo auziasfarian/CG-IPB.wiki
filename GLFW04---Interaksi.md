@@ -27,3 +27,43 @@ Jenis kedua terbagi menjadi:
 * glfwSetWindowMaximizeCallback: jendela di-_maximize_.
 * glfwSetWindowFocusCallback: jendela aktif atau tidak aktif.
 
+## Bedah Kode
+Sekarang, kita akan melihat bagaimana cara merespons _event_ dengan menggunakan _callback_. Sebagai demo, kita akan menggunakan sebuah _class_ bernama Rectangle yang dapat digunakan untuk menggambar sebuah kotak di layar. 
+
+```cpp
+#include <GLFW/glfw3.h>
+#include <iostream>
+#include <list>
+#include <iterator>
+
+using namespace std;
+
+/*
+ * CLASSES DECLARATION
+ */
+
+// Rectangle class
+class Rectangle{
+public:
+    double x=200, y=200;
+    double prevY = 0;
+    int red = 255, green = 255, blue = 255;
+    int size = 20;
+
+    void display()
+    {
+        glBegin(GL_POLYGON);
+            glColor3ub(red, green, blue);
+            glVertex2f(-size + x,  size + y);
+            glVertex2f( size + x,  size + y);
+            glVertex2f( size + x, -size + y);
+            glVertex2f(-size + x, -size + y);
+        glEnd();
+    }
+
+    GLboolean checkIfSelected(){}
+    void doIfKeyPressed(int key, int action){}
+    void doIfClicked(int button, int action, double posx, double posy){}
+};
+Rectangle rect;
+``` 
