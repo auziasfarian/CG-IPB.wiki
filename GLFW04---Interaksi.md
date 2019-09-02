@@ -79,7 +79,7 @@ Pada bagian selanjutnya, kita akan mendefinisikan prototipe dari fungsi _callbac
  * CALLBACKS FUNCTIONS
  */
 static void error_callback(int error, const char* description) {
-    fputs(description);
+    //fputs(description);
 }
 
 // Callback untuk merespons penekanan kunci pada keyboard
