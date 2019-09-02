@@ -79,7 +79,7 @@ Pada bagian selanjutnya, kita akan mendefinisikan prototipe dari fungsi _callbac
  * CALLBACKS FUNCTIONS
  */
 static void error_callback(int error, const char* description) {
-    fputs(description, stderr);
+    fputs(description);
 }
 
 // Callback untuk merespons penekanan kunci pada keyboard
@@ -101,12 +101,11 @@ int main(void) {
     /* Creating Windows */
     GLFWwindow* window;
     glfwSetErrorCallback(error_callback);
-    if (!glfwInit()) exit(EXIT_FAILURE);
+    if (!glfwInit());
     glfwWindowHint(GLFW_RESIZABLE, GLFW_FALSE);
     window = glfwCreateWindow(400, 400, "Interaction", NULL, NULL);
     if (!window){
         glfwTerminate();
-        exit(EXIT_FAILURE);
     }
     glfwMakeContextCurrent(window);
     glfwSwapInterval(1);
@@ -143,7 +142,7 @@ int main(void) {
     /* Destroying Windows */
     glfwDestroyWindow(window);
     glfwTerminate();
-    exit(EXIT_SUCCESS);
+    //exit(EXIT_SUCCESS);
 }
 ```
 
