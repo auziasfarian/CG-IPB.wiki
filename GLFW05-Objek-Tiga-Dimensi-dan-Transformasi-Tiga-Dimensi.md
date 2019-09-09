@@ -26,5 +26,11 @@ static void grid(int x, int y)
     glVertex2f(0,-y);
     glVertex2f(0,y);*/
     glEnd();
+
+void display()
+{
+    grid(10,10);
+
+}
 }
 ```
