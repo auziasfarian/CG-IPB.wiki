@@ -1,3 +1,7 @@
+# **PRAKTIKUM GRAFIKA KOMPUTER**
+
+## **Pertemuan 5 : Objek Tiga Dimensi dan Transformasi Tiga Dimensi**
+
 
 ### Membuat Grid
 ```cpp
