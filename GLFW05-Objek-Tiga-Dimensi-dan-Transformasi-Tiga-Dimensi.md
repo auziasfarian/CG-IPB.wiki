@@ -76,7 +76,7 @@ Tugas : Membuat Kincir
 ### Transformasi 3D pada objek kubus
 Salin kode program .cpp berikut:
 
-```
+```cpp
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
 
