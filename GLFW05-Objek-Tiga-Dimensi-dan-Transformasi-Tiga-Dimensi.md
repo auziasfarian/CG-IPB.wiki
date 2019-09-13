@@ -71,10 +71,17 @@ int main(void) {
 }
 ```
 
-Tugas : Membuat Kincir
-
 ### Transformasi 3D pada objek kubus
-Salin kode program .cpp berikut:
+
+Ikuti langkah berikut untuk menjalankan kode program objek 3D dan transformasinya di Codeblocks:
+
+1. Unduh library GL / glew.h pada link [berikut](https://sourceforge.net/projects/glew/files/glew/2.1.0/glew-2.1.0-win32.zip/download),
+
+2. Compress file yang telah diunduh, kemudian pindahkan file di dalam folder bin, include, lib ke folder directory instalasi codeblocks pada PC mu,
+
+3. Buka aplikasi Codeblocks, kemudian pilih menu Setting > Compiler > tab Linker Settings, lalu tambahkan library bernama "libglu32.a" pada folder directory instalasi Codeblocks > MinGW > Lib.
+
+4. Salin dan jalankan kode program C++ berikut:
 
 ```cpp
 #include <GL/glew.h>
@@ -205,3 +212,5 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
+
+Tugas : Membuat Kincir dalam format .cpp
