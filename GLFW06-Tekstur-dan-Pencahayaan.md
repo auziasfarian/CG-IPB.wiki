@@ -6,6 +6,8 @@ Texturing an object is the process of mapping a 2D (or sometimes 3D) image onto 
 
 Lighting is required to set the mood for a scene. Lighting also provides a cue to the eye what the direction and shape of an object has. With the correct use of lighting we can make a scene dark and gloomy or bright and cheery.
 
+## Materials
+
 Materials are used to determine how the light interacts with the surface of the model. A model can appear very shiny or very dull depending on the material properties of the model.
 
 ## Dependencies
