@@ -1,4 +1,4 @@
-## # Texture
+## Texture
 
 Texturing an object is the process of mapping a 2D (or sometimes 3D) image onto a 3D model so that you can achieve much higher detail in the model without using a lot of vertices. Without textures the only way to acquire the level of detail that can be achieved using texture mapping would be to specify a different colored vertex for each pixel of the screen. As you can imagine, adding detail to a model in this way can be very inefficient.
 
@@ -12,9 +12,9 @@ Materials are used to determine how the light interacts with the surface of the 
 
 For this article, I will rely on several 3rd party libraries to simplify programming.
 
-GLUT: GLUT is used to quickly setup a render window and to handle keyboard and mouse events. You can obtain pre-compiled GLUT libraries for Win32 here: http://user.xmission.com/~nate/glut.html.
-GLM: GLM is a math library that is designed with the OpenGL specification in mind. You can get the latest version of GLM from here: http://glm.g-truc.net/.
-SOIL: The Simple OpenGL Image Library is the easiest way I am currently aware of that to load textures into OpenGL. With a single method, you can load textures and get an OpenGL texture object back. You can get the latest version of SOIL here: http://www.lonesock.net/soil.html
+1. GLUT: GLUT is used to quickly setup a render window and to handle keyboard and mouse events. You can obtain pre-compiled GLUT libraries for Win32 here: http://user.xmission.com/~nate/glut.html.
+2. GLM: GLM is a math library that is designed with the OpenGL specification in mind. You can get the latest version of GLM from here: http://glm.g-truc.net/.
+3. SOIL: The Simple OpenGL Image Library is the easiest way I am currently aware of that to load textures into OpenGL. With a single method, you can load textures and get an OpenGL texture object back. You can get the latest version of SOIL here: http://www.lonesock.net/soil.html
 
 ## Demo
 https://www.3dgep.com/demos/lighting_demo.html
