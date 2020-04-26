@@ -6,9 +6,6 @@ Repositori GitHub ini menyimpan seluruh materi praktikum termasuk kode sumber ya
 
 # Pengajar
 - Auzi Asfarian (Koordinator)
-- Hendra Rahmawan
-- Shelvie Nidya Neyman
-- Muhammad Asyhar Agmalaro
 
 # Asisten
 - Muhammad Iqbal Shiddiq (Sesi Senin)
