@@ -108,20 +108,12 @@ Default yang ditetapkan pada glfw untuk titik koordinat (0,0) berada di tengah. 
 - Parameter pertama adalah titik koordinat x dan parameter kedua adalah titik koordinat y.
 
 Contoh : Membuat segitiga berwarna hijau
->       glBegin(GL_TRIANGLES);
->       glColor3d(0, 255, 0);
->       glVertex2f(-0.6f, -0.4f);
->       glVertex2f(0.6f, -0.4f);
->       glVertex2f(0.f, 0.6f);
->       glEnd();
-
-atau
 ```cpp
 glBegin(GL_TRIANGLES);
 glColor3d(0, 255, 0);
-glVertex2d(0, 0);
-glVertex2d(0, 10);
-glVertex2d(5, 10);
+glVertex2d(400, 200);
+glVertex2d(600, 500);
+glVertex2d(200, 500);
 glEnd();
 ```
 Contoh GL_LINE_LOOP
@@ -131,9 +123,10 @@ void display()  {
   glColor3f(0.0, 1.0, 0.0);
   
   glBegin(GL_LINE_LOOP);
-  glVertex2f(-0.7, -0.7);
-  glVertex2f(0.7, -0.7);
-  glVertex2f(0, 0.7);
+  glVertex2d(400, 200);
+  glVertex2d(600, 200);
+  glVertex2d(600, 500);
+  glVertex2d(200, 500);
   glEnd();
   
   glFlush();
