@@ -93,7 +93,8 @@ Fungsi setup_viewport dan display dapat dipanggil dalam fungsi main
       while (!glfwWindowShouldClose(window)){
            setup_viewport(window);
            display();
-          glfwSwapBuffers(window);
+           glfwSwapBuffers(window);
+           glfwPollEvents();
        }
 ```
 ### Sistem Koordinat
