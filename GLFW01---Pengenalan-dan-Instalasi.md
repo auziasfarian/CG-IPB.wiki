@@ -13,6 +13,9 @@
 
 ### Instalasi GLFW di Windows 
 Kali ini hal yang akan dilakukan adalah instalasi GLFW pada Code::Blocks (pastikan sudah ada Code::Blocks pada komputer atau laptop yang akan digunakan).
+
+<b> Catatan : tahapan dibawah hanya bisa dilakukan untuk codeblocks 17.12, tidak bisa pada codeblocks 20.03 </b>
+
 Hal yang perlu dilakukan untuk instalasi GLFW adalah:
 1. Download source code GLFW di [Source Code GLFW 3.3](https://github.com/auziasfarian/CG-IPB/tree/master/01.%20GLFW/Berkas%20Instalasi)
 2. Extract file yang sudahdi download
