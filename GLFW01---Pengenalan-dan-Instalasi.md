@@ -18,7 +18,7 @@ Kali ini hal yang akan dilakukan adalah instalasi GLFW pada Code::Blocks (pastik
 
 Hal yang perlu dilakukan untuk instalasi GLFW adalah:
 
-Untuk codeblocks <b>17.12</b> :
+<b> Untuk Code::Blocks 17.12</b> :
 1. Download source code GLFW di [Source Code GLFW 3.3](https://github.com/auziasfarian/CG-IPB/tree/master/01.%20GLFW/Berkas%20Instalasi)
 2. Extract file yang sudah di download
 3. Copy folder "include", "lib", dan "glad", kemudian paste ke dalam folder C:/Program Files/CodeBlocks/MinGW
@@ -27,15 +27,15 @@ Untuk codeblocks <b>17.12</b> :
 6. Pilih menu Linker settings lalu tambahkan library secara berurutan dari atas ke bawah: glfw3dll.a , libgdi32.a , libglfw3.a , libopengl32.a
 <h1 align="center"><img src="https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/01%20-%20Pengenalan%20dan%20Instalasi%20GLFW/urutan%20library.png"></h1>
 
-Untuk codeblocks <b>20.03</b> :
+<b> Untuk Code::Blocks 20.03</b> :
 1. Download source code GLFW di  [Source Code GLFW](https://www.glfw.org/download.html), pilih yang windows pre-compiled binaries 64-bit
 2. Extract file yang sudah di download, kemudian di dalam file tersebut terdapat folder bernama "lib-mingw-64" rename jadi "lib"
 3. Copy file glfw3.dll yang terdapat pada folder lib tadi ke dalam folder C:/Windows/System32 dan C:/Windows/System
 5. Buka program Code::Blocks, lalu pilih menu Settings lalu pilih Compiler
 6. Pilih menu Linker settings lalu tambahkan library secara berurutan dari atas ke bawah: libglfw3.a , libglfw3dll.a , libopengl32.a , libgdi32.a
-<h1 align="center"><img src="https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/01%20-%20Pengenalan%20dan%20Instalasi%20GLFW/urutan%20library.png"></h1>
+<h1 align="center"><img src="https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/01%20-%20Pengenalan%20dan%20Instalasi%20GLFW/581803.jpg" width="50%"></h1>
 7. Kemudian pindah ke menu Search Directories, pada menu compiler tambahkan library ke folder include yang sebelumnya di download dan pada menu linker tambahkan library ke folder lib yang sebelumnya di download seperti pada gambar di bawah
-<h1 align="center"><img src="https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/01%20-%20Pengenalan%20dan%20Instalasi%20GLFW/urutan%20library.png"></h1>
+<h1 align="center"><img src="https://github.com/auziasfarian/CG-IPB/blob/master/01.%20GLFW/01%20-%20Pengenalan%20dan%20Instalasi%20GLFW/581802.jpg"></h1>
 
 
 
