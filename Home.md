@@ -8,8 +8,11 @@ Repositori GitHub ini menyimpan seluruh materi praktikum termasuk kode sumber ya
 - Auzi Asfarian (Koordinator)
 
 # Asisten
-- Fathiya
-- Friska Meilani
+- M. Fauzan Ramadhan
+- M. Rayhanendra Adikoesoemo
+- Rafiandi Ammar Putra
+- Berly Setiawan
+- Muhammad Hafiduddin
 
 # Silabus
 [UTS](https://github.com/auziasfarian/CG-IPB/tree/master/01.%20GLFW)
