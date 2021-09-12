@@ -73,7 +73,7 @@ int main(void) {
 
 ### Transformasi 3D pada objek kubus
 
-Ikuti langkah berikut untuk menjalankan kode program objek 3D dan transformasinya di Codeblocks:
+Ikuti langkah berikut untuk menjalankan kode program objek 3D dan transformasinya di Codeblocks 17.12:
 
 1. Unduh library GL / glew.h pada link [berikut](https://sourceforge.net/projects/glew/files/glew/2.1.0/glew-2.1.0-win32.zip/download),
 
@@ -81,7 +81,20 @@ Ikuti langkah berikut untuk menjalankan kode program objek 3D dan transformasiny
 
 3. Buka aplikasi Codeblocks, kemudian pilih menu Setting > Compiler > tab Linker Settings, lalu tambahkan library bernama "libglu32.a" pada folder directory instalasi Codeblocks > MinGW > Lib.
 
-4. Salin dan jalankan kode program C++ berikut:
+4. Salin dan jalankan kode program C++ dibawah
+
+Ikuti langkah berikut untuk menjalankan kode program objek 3D dan transformasinya di Codeblocks 20.03:
+
+1. Unduh library GL / glew.h pada link [berikut](https://sourceforge.net/projects/glew/files/glew/2.1.0/glew-2.1.0-win32.zip/download),
+
+2. Compress file yang telah diunduh, kemudian pindahkan file di dalam folder bin, include, lib ke folder directory instalasi Codeblocks > MinGW > x86_64-w64-mingw32 pada PC mu
+
+3. Copy file di dalam folder include dan lib ke folder directory yang menyimpan GLFW 3.3.4 kamu. Misalnya di Program Files > glfw-3.3.4.bin.WIN64
+
+4. Buka aplikasi Codeblocks, kemudian pilih menu Setting > Compiler > tab Linker Settings, lalu tambahkan library bernama "libglu32.a" pada folder directory instalasi Codeblocks > MinGW > x86_64-w64-mingw32 > Lib
+
+5. Salin dan jalankan kode program C++ dibawah
+
 
 ```cpp
 #include <GL/glew.h>
